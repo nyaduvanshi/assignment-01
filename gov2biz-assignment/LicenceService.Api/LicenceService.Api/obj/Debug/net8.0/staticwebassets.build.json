@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "I4HvCc2YNwVZKccHfLoTSRyOk0GwAebFM31a57VmiPk=",
+  "Source": "LicenceService.Api",
+  "BasePath": "_content/LicenceService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

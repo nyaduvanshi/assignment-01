@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\LicenceService.Api\\LicenceService.Api\\LicenceService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\DocumentService.Api\\DocumentService.Api\\DocumentService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NotificationService.Api\\NotificationService.Api\\NotificationService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FrontEndMVC\\FrontEndMVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Api", "PaymentService.Api\PaymentService.Api.csproj", "{527B5643-2EE3-49AD-94AA-7A0A430698CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{527B5643-2EE3-49AD-94AA-7A0A430698CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{527B5643-2EE3-49AD-94AA-7A0A430698CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{527B5643-2EE3-49AD-94AA-7A0A430698CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{527B5643-2EE3-49AD-94AA-7A0A430698CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7ABD0E69-3C42-4107-B434-D5ACD05F4B44}
+	EndGlobalSection
+EndGlobal

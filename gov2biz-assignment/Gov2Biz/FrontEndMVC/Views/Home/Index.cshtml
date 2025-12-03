@@ -1,0 +1,16 @@
+﻿<div style="text-align:right;">
+    <a href="/Auth/Logout" class="btn btn-danger">Logout</a>
+</div>
+
+<h2>Dashboard</h2>
+
+@if (ViewBag.Licenses != null)
+{
+    <pre>
+        @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.Licenses, Newtonsoft.Json.Formatting.Indented))
+        </pre>
+}
+else
+{
+    <p>No licenses found.</p>
+}

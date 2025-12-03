@@ -1,0 +1,11 @@
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\bin\Debug\net8.0\Shared (Class Library).deps.json
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\bin\Debug\net8.0\Shared (Class Library).dll
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\bin\Debug\net8.0\Shared (Class Library).pdb
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).GeneratedMSBuildEditorConfig.editorconfig
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).AssemblyInfoInputs.cache
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).AssemblyInfo.cs
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).csproj.CoreCompileInputs.cache
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).dll
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\refint\Shared (Class Library).dll
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\Shared (Class Library).pdb
+D:\MyFiles\gov2biz-assignment\Shared (Class Library)\Shared (Class Library)\obj\Debug\net8.0\ref\Shared (Class Library).dll
