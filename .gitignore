@@ -1,0 +1,31 @@
+# Visual Studio cache/options directory
+.vs/
+
+# Rider cache directory
+.idea/
+
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# User-specific files
+*.user
+*.userprefs
+*.suo
+*.db
+
+# IDEs
+*.sln.user
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Roslyn analyzers
+.vs/
+
+# MacOS
+.DS_Store
